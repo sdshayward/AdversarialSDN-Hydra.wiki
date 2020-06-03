@@ -14,6 +14,19 @@ IEEE Conference on Network Function Virtualization and Software Defined Networks
 
 If you fork this project for your own development, please credit the AdversarialSDN-Hydra Github project and reference the [IEEE NFV-SDN 2019](https://ieeexplore.ieee.org/abstract/document/9040101) article. Please read these Contribution Rules.
 
+## Contribution Guidelines
+These are the guidelines you need to keep in mind while contributing:
+
+* The code must have been thoroughly tested in your local development environment.
+* The code must be both python 2 and 3 compatible.
+* The code must follow the PEP8 styling guidelines as much as possible.
+* Each pull request should have only one commit related to each update.
+* Please open different pull requests for individual updates.
+* The commit messages should be meaningful.
+* Be sure to add the concerned documentation for the added feature (such as a README).
+* Branch from develop and PR to develop.
+For any doubts regarding the guidelines please contact the project leaders.
+
 ## Links
 * Wiki: 
 * Github: https://github.com/sdshayward/AdversarialSDN-Hydra
