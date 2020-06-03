@@ -25,6 +25,7 @@ These are the guidelines you need to keep in mind while contributing:
 * The commit messages should be meaningful.
 * Be sure to add the concerned documentation for the added feature (such as a README).
 * Branch from develop and PR to develop.
+
 For any doubts regarding the guidelines please contact the project leaders.
 
 ## Links
